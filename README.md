@@ -1,5 +1,16 @@
 # Bus Travel Booking Management System
 
+## Project Screenshots
+
+### Screenshot 1
+![Project Screenshot 1](screenshots/Screenshot%202026-12-04%20114742.png)
+
+### Screenshot 2
+![Project Screenshot 2](screenshots/Screenshot%202026-12-04%20114646.png)
+
+### Screenshot 3
+![Project Screenshot 3](screenshots/Screenshot%202026-12-04%20114721.png)
+
 A college mini-project: a full-stack bus ticket booking app built with **Spring Boot 3, Spring Data JPA, MySQL** and a **Bootstrap 5 + Vanilla JavaScript** frontend.
 
 ## 1. Introduction
